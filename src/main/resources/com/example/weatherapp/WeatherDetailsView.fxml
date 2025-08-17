@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.net.URL?>
+<?import javafx.geometry.Insets?>
+<?import javafx.geometry.Pos?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox fx:id="rootPane" alignment="TOP_CENTER" prefHeight="300.0" prefWidth="320.0" spacing="10.0"
+      styleClass="details-pane" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.weatherapp.controller.WeatherDetailsController">
+    <stylesheets>
+        <URL value="@styles.css"/>
+    </stylesheets>
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0"/>
+    </padding>
+
+    <!-- ŞEHİR VE İKON BÖLÜMÜ -->
+    <Label fx:id="cityLabel" text="Şehir Yükleniyor..."/>
+    <ImageView fx:id="weatherIconView" fitHeight="100.0" fitWidth="100.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+    <Label fx:id="descriptionLabel" text="Durum: -" visible="false"/>
+
+    <!-- YÜKLEME GÖSTERGESİ -->
+    <ProgressIndicator fx:id="loadingIndicator" prefHeight="60.0" prefWidth="60.0"/>
+
+    <!-- VERİ DETAYLARI BÖLÜMÜ -->
+    <VBox fx:id="weatherDataBox" alignment="CENTER_LEFT" spacing="15.0" visible="false">
+        <padding>
+            <Insets top="10.0"/>
+        </padding>
+
+        <!-- Sıcaklık Bilgisi -->
+        <Label fx:id="temperatureLabel" styleClass="info-label">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Label>
+
+        <!-- Rüzgar Hızı Bilgisi -->
+        <Label fx:id="windSpeedLabel" styleClass="info-label">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Label>
+
+    </VBox>
+</VBox>

@@ -1,0 +1,111 @@
+/* Arkaplanı değiştireceğimiz ana pencerenin root elemanına bir stil sınıfı atayacağız. */
+.details-pane {
+
+    -fx-background-color: #635d5d !important;
+    -fx-alignment: top-center;
+}
+
+.details-pane .label {
+    -fx-text-fill: #333333;
+}
+
+#cityLabel {
+    -fx-text-fill: #000000;
+}
+
+.root-pane {
+    -fx-background-color: #f4f4f4;
+}
+
+.root-pane .label {
+    -fx-font-size: 14px;
+    -fx-text-fill: #333333;
+}
+
+.main-pane {
+    -fx-background-color: #f4f4f4;
+}
+
+.main-pane .title-label {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.main-pane .combo-box {
+    -fx-background-color: white;
+    -fx-border-color: #FF0000;
+    -fx-border-radius: 5;
+    -fx-background-radius: 5;
+    -fx-font-size: 14px;
+    -fx-padding: 40% !important;
+    -fx-end-margin: 40% !important;
+
+
+}
+
+/* ComboBox açıldığındaki liste hücrelerinin stili */
+.combo-box-popup .list-view .list-cell {
+    -fx-background-color: white;
+    -fx-text-fill: #333333;
+}
+/* ComboBox'ta hücre üzerine gelindiğindeki stil */
+.combo-box-popup .list-view .list-cell:hover {
+    -fx-background-color: #007bff;
+    -fx-text-fill: white;
+}
+
+/* "Hava Durumunu Getir" Butonu Stili */
+.main-pane .button {
+    -fx-background-color: #007bff; /* Çekici bir mavi renk */
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-background-radius: 5; /* Yuvarlak köşeler */
+    -fx-padding: 8 15 8 15; /* İç boşluk (üst-sağ-alt-sol) */
+}
+
+/* Butonun üzerine gelindiğindeki stil (hover efekti) */
+.main-pane .button:hover {
+    -fx-background-color: #0056b3; /* Daha koyu bir mavi */
+    -fx-cursor: hand; /* Fare imlecini el şekline getirir */
+}
+
+/* Buton pasif durumdaykenki stil */
+.main-pane .button:disabled {
+    -fx-opacity: 0.6; /* Daha soluk gösterir */
+}
+
+
+/* --- Hava Durumu Detay Ekranı Stilleri (.details-pane) --- */
+
+
+/* Şehir başlığı etiketi */
+.details-pane #cityLabel { /* ID seçicisi (#) ile daha spesifik hale getirelim */
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1a2b45; /* Koyu lacivert tonu */
+    -fx-padding: 0 0 10 0; /* Altına biraz boşluk */
+}
+
+/* Hava durumu açıklamasını içeren etiket (Durum: Parçalı bulutlu) */
+.details-pane #descriptionLabel {
+    -fx-font-size: 18px;
+    -fx-font-style: italic;
+    -fx-text-fill: #555555;
+}
+
+/* Sıcaklık, rüzgar hızı gibi veri etiketleri için ortak bir stil sınıfı */
+.details-pane .info-label {
+    -fx-font-size: 16px;
+    -fx-text-fill: #333333;
+}
+
+/* Bilgi etiketlerindeki veri kısmını (örn: "25.4 °C") daha belirgin yapmak için */
+.info-label .text {
+    -fx-font-weight: bold;
+}
+
+/* Veri etiketlerinin solundaki küçük ikonlar için */
+.info-label .graphic {
+    -fx-padding: 0 10 0 0; /* İkon ile metin arasına boşluk */
+}
